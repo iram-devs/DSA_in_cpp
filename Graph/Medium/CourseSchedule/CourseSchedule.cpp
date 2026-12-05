@@ -5,7 +5,7 @@ using namespace std;
 class Solution {
 public:
     bool canFinish(int numCourses, vector<vector<int>>& prerequisites) {
-        vector<int> adj[numCourses];
+        vector<vector<int>> adj(numCourses);
         for(int i=0;i<prerequisites.size();i++)
         {
             int u = prerequisites[i][0];
